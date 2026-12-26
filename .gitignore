@@ -1,0 +1,8 @@
+node_modules/
+*.local
+.env
+.env.*
+*.log
+*.tsbuildinfo
+DMD-respaldo*.json
+respaldo*.json
